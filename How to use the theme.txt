@@ -1,0 +1,18 @@
+To change the theme or use Theme.php, simply follow these steps:
+
+Open the Theme.php file: Use a text editor (like Notepad, VS Code, Sublime Text) to open the file named Theme.php.
+
+Locate the theme definition line: Look for the line that says:
+$selected_theme_name = 'Ocean';
+
+Change the theme name: You will see the current theme name enclosed in single quotes (' '), which is 'Ocean' in the example. You can change this name to any of the other available themes listed in the Theme.php file.
+Available themes include: 'Ocean', 'Forest', 'Space', 'Desert', 'Volcano', 'Snowy Tundra', 'Magical Kingdom', 'Industrial City', 'Sunset Beach', 'Candy Land'.
+
+For example: If you want to switch to the 'Forest' theme, modify that line to:
+$selected_theme_name = 'Forest';
+
+Save the file: After changing the theme name, save the Theme.php file.
+
+Refresh the webpage: Open your webpage in a browser and refresh it (press F5 or the refresh button). The website will immediately display with the new theme you selected.
+
+That's it! Your website will now reflect the color theme you've chosen.
